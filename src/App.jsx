@@ -26,7 +26,7 @@ function Certificate({ data, forwardRef }) {
       <div
         style={{
           position: 'absolute',
-          top: 310,
+          top: 380,
           left: 80,
           right: 80,
           textAlign: 'justify',
